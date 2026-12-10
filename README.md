@@ -1,16 +1,19 @@
-## Hi there 👋
+### Hi, I'm Álvaro 👋
 
-<!--
-**AlvaroManrique/AlvaroManrique** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Aspiring Software Developer focused on building practical projects with **Python** and **C++**.
 
-Here are some ideas to get you started:
+#### 🚀 Currently Working On
+- 🔐 **C++ Password Manager**: Building a console-based password manager from scratch, evolving from file persistence toward master password hashing and encryption.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+#### 🛠️ Tech Stack
+- **Languages:** Python, C++
+- **Tools & Technologies:** Git, GitHub, Ollama, REST APIs
+
+#### 📌 Featured Projects
+| Project | Description | Tech |
+| :--- | :--- | :--- |
+| **[ai-games](https://github.com/AlvaroManrique/ai-games)** | Console elimination game powered by local LLMs (`llama3`) with modular agent personalities and anti-self-vote validation. | Python, Ollama |
+| **Discord Utility Bot** | Multi-purpose Discord bot with real-time crypto prices, tech news headlines, and dynamic QR code generation. | Python, REST APIs |
+
+#### 📫 Connect with Me
+- LinkedIn: [Álvaro Manrique](https://www.linkedin.com/in/alvaromanrique)
