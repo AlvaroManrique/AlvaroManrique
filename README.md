@@ -13,7 +13,7 @@ Aspiring Software Developer focused on building practical projects with **Python
 | Project | Description | Tech |
 | :--- | :--- | :--- |
 | **[ai-games](https://github.com/AlvaroManrique/ai-games)** | Console elimination game powered by local LLMs (`llama3`) with modular agent personalities and anti-self-vote validation. | Python, Ollama |
-| **Discord Utility Bot** | Multi-purpose Discord bot with real-time crypto prices, tech news headlines, and dynamic QR code generation. | Python, REST APIs |
+**[Discord Bot](https://github.com/AlvaroManrique/discord-bot)** | Multi-purpose Discord bot with real-time crypto prices, tech news headlines, and dynamic QR code generation. | Python, REST APIs |
 
 #### 📫 Connect with Me
 - LinkedIn: [Álvaro Manrique](https://www.linkedin.com/in/alvaromanrique)
